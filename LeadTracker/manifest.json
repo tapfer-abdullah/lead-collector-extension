@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Leads Tracker",
+  "version": "2.0.0",
+  "description": "This extension helps you track your leads and manage them effectively.",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "lead-icon.png"
+  },
+  "permissions": ["tabs"]
+}
